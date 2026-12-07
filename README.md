@@ -1,13 +1,42 @@
+## Technology Stack
 
-## GitHub Activity
+### Frontend Engineering
 
-<p align="center">
-  <a href="https://github.com/rajarathinam-MurugesaPandiyan">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajarathinam-MurugesaPandiyan&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,html,css&theme=dark" alt="Frontend technologies" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajarathinam-MurugesaPandiyan&show_icons=true&hide_border=true&theme=github_dark" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajarathinam-MurugesaPandiyan&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Most used programming languages" />
+### Backend Engineering
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=go,nodejs,java,express&theme=dark" alt="Backend technologies" />
+  </a>
 </p>
+
+### Mobile Development
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile technologies" />
+  </a>
+</p>
+
+### Databases & Storage
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="Databases" />
+  </a>
+</p>
+
+### DevOps & Developer Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,postman,vscode,figma&theme=dark" alt="Developer tools" />
+  </a>
+</p>
+
